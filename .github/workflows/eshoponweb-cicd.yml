@@ -9,7 +9,7 @@ env:
   LOCATION: australiaeast
   TEMPLATE-FILE: infra/webapp.bicep
   SUBSCRIPTION-ID: 10fdbfad-204e-4cf4-a42a-d1ce8ca9ada2
-  WEBAPP-NAME: eshoponweb-webapp-az400
+  WEBAPP-NAME: eshoponweb-webapp-azdevopsar
 
 jobs:
   #Build, test and publish .net web project in repository
